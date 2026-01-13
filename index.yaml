@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  shipping:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-01-13T19:33:17.8006228+05:30"
+    description: A Helm chart for Kubernetes
+    digest: dc935d3d29b027d9e02adaa8935de069b4ab900abd72d9d06d547d1e3232be2a
+    name: shipping
+    type: application
+    urls:
+    - shipping-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-01-13T19:33:17.7993373+05:30"
